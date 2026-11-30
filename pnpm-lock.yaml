@@ -213,8 +213,8 @@ importers:
         specifier: 1.65.1
         version: 1.65.1
       '@qlik/oxfmt-config':
-        specifier: 0.2.6
-        version: 0.2.6(oxfmt@0.79.0)
+        specifier: 0.2.7
+        version: 0.2.7(oxfmt@0.79.0)
       '@qlik/oxlint-config':
         specifier: 0.8.7
         version: 0.8.7(oxlint-tsgolint@7.0.2008)(oxlint@1.94.0(oxlint-tsgolint@7.0.2008))
@@ -1846,8 +1846,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  '@qlik/oxfmt-config@0.2.6':
-    resolution: {integrity: sha512-AvY4dF5A6zHxW6Xf4IoQj5RT8kN78h6Fdk4Q+NCgXn25RgojPMJymjbC7QpkU1I9m9IWaUTm+sss3vIvAKpNlw==}
+  '@qlik/oxfmt-config@0.2.7':
+    resolution: {integrity: sha512-+cfk7jwjHLNWrjEjuOx/h3UlgBDiXm9PqB2lSGuFoQgVvJkBlg0mvx858eIWFh/VRss2pFde2wegWBrJzFWoRQ==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       oxfmt: '>=0.38.0'
@@ -6923,7 +6923,7 @@ snapshots:
     dependencies:
       playwright: 1.65.1
 
-  '@qlik/oxfmt-config@0.2.6(oxfmt@0.79.0)':
+  '@qlik/oxfmt-config@0.2.7(oxfmt@0.79.0)':
     dependencies:
       oxfmt: 0.79.0
 
