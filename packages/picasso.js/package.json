@@ -1,6 +1,6 @@
 {
   "name": "picasso.js",
-  "version": "2.11.7",
+  "version": "2.12.0",
   "gitHead": "b6ca9d1ed11709ec18f227b7b7077ce34d61857b",
   "description": "A charting library streamlined for building visualizations for the Qlik Sense Analytics platform.",
   "keywords": [

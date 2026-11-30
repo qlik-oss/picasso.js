@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.12.0](https://github.com/qlik-oss/picasso.js/compare/v2.11.7...v2.12.0) (2026-11-30)
+
+### Features
+
+* migrate ESLint to oxlint with @qlik/oxlint-config ([#1078](https://github.com/qlik-oss/picasso.js/issues/1078)) ([26d1f6d](https://github.com/qlik-oss/picasso.js/commit/26d1f6dde9835656ba7311f9998721765bc69b45))
+
+
 ## [2.11.7](https://github.com/qlik-oss/picasso.js/compare/v2.11.6...v2.11.7) (2026-08-20)
 
 **Note:** Version bump only for package picasso-plugin-q

@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [2.12.0](https://github.com/qlik-oss/picasso.js/compare/v2.11.7...v2.12.0) (2026-11-30)
+
+### Bug Fixes
+
+* **native:** reevaluate interaction enable ([#1210](https://github.com/qlik-oss/picasso.js/issues/1210)) ([2484e52](https://github.com/qlik-oss/picasso.js/commit/2484e52cd3d619815146dbb69362f35e6a14075b))
+
+### Features
+
+* migrate ESLint to oxlint with @qlik/oxlint-config ([#1078](https://github.com/qlik-oss/picasso.js/issues/1078)) ([26d1f6d](https://github.com/qlik-oss/picasso.js/commit/26d1f6dde9835656ba7311f9998721765bc69b45))
+* provide picasso dev skills with the published package ([#1083](https://github.com/qlik-oss/picasso.js/issues/1083)) ([83f54f5](https://github.com/qlik-oss/picasso.js/commit/83f54f50cf0d4eca41e57dedcd67f96bb5240d52))
+
+
 ## [2.11.7](https://github.com/qlik-oss/picasso.js/compare/v2.11.6...v2.11.7) (2026-08-20)
 
 **Note:** Version bump only for package picasso.js

@@ -5,9 +5,12 @@
       "conventionalCommits": true,
       "forcePublish": true,
       "message": "chore(release): %s 🚀",
-      "ignore": ["test-utils", "docs"]
+      "ignore": [
+        "test-utils",
+        "docs"
+      ]
     }
   },
-  "version": "2.11.7",
+  "version": "2.12.0",
   "npmClient": "pnpm"
 }

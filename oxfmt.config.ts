@@ -9,5 +9,12 @@ export default defineConfig({
   // jsdoc: {
   //   commentLineStrategy: 'keep',
   // },
-  ignorePatterns: ['docs/scriptappy.json', 'packages/picasso.js/types/index.d.ts', 'pnpm-lock.yaml'],
+  ignorePatterns: [
+    // Lerna rewrites these during versioning, after package version scripts run.
+    '**/CHANGELOG.md',
+    'lerna.json',
+    'docs/scriptappy.json',
+    'packages/picasso.js/types/index.d.ts',
+    'pnpm-lock.yaml',
+  ],
 });

@@ -1,6 +1,6 @@
 {
   "name": "test-utils",
-  "version": "2.11.7",
+  "version": "2.12.0",
   "private": true,
   "description": "Common test utilities"
 }
