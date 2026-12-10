@@ -26,12 +26,12 @@
     "types:check": "tsc --noEmit"
   },
   "devDependencies": {
-    "@babel/cli": "8.1.4",
-    "@babel/core": "8.1.4",
-    "@babel/eslint-parser": "8.1.2",
-    "@babel/plugin-transform-react-jsx": "8.0.1",
-    "@babel/preset-env": "8.1.4",
-    "@babel/preset-react": "8.0.1",
+    "@babel/cli": "8.1.5",
+    "@babel/core": "8.1.5",
+    "@babel/eslint-parser": "8.1.5",
+    "@babel/plugin-transform-react-jsx": "8.1.5",
+    "@babel/preset-env": "8.1.5",
+    "@babel/preset-react": "8.1.5",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@playwright/test": "1.65.2",
