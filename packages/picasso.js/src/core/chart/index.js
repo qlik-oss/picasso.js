@@ -130,14 +130,14 @@ import componentCollectionFn from './component-collection';
 
 /**
  * @typedef {object} BrushTriggerSettings
- * @property {string} [on] Type of interaction to trigger brush on
- * @property {string} [action] Type of interaction to respond with
+ * @property {'tap'|'over'} [on] Type of interaction to trigger brush on. Available options are 'tap' and 'over' - 'tap' responds to mouseup/touchend events and is used by default, 'over' responds to mousemove events.
+ * @property {'add'|'remove'|'set'|'toggle'|function} [action] Type of action to respond with. Available options are 'add', 'remove', 'set' and 'toggle', or a function returning one of them (called with the event as parameter). Defaults to 'toggle' when `on` is 'tap' and 'set' when `on` is 'over'.
  * @property {string[]} [contexts] Name of the brushing contexts to affect
- * @property {string[]} [data] The mapped data properties to add to the brush
- * @property {string} [propagation] Control the event propagation when multiple shapes are tapped. Disabled by default
- * @property {string} [globalPropagation] Control the event propagation between components. Disabled by default
- * @property {number} [touchRadius] Extend contact area for touch events. Disabled by default
- * @property {number} [mouseRadius] Extend contact area for regular mouse events. Disabled by default
+ * @property {string[]} [data] The mapped data properties to add to the brush. Defaults to the data of the shape itself.
+ * @property {'stop'} [propagation] Control the event propagation when multiple shapes are tapped. Available option is 'stop', which prevents the trigger from propagating further than the first shape. Disabled by default
+ * @property {'stop'} [globalPropagation] Control the event propagation between components. Available option is 'stop', which prevents triggers of the same type from being triggered on other components. Disabled by default
+ * @property {number} [touchRadius] Extend contact area for touch events, in pixels. Disabled by default
+ * @property {number} [mouseRadius] Extend contact area for regular mouse events, in pixels. Disabled by default
  * @example
  * {
  *    on: 'tap',
@@ -155,11 +155,11 @@ import componentCollectionFn from './component-collection';
  * @typedef {object} BrushConsumeSettings
  * @property {string} [context] Name of the brush context to observe
  * @property {string[]} [data] The mapped data properties to observe
- * @property {string} [mode] Data properties operator: and, or, xor.
- * @property {function} [filter] Filtering function
+ * @property {'and'|'or'|'xor'} [mode] Data properties operator. Available options are 'and', 'or' and 'xor' - 'or' is the default and matches when at least one of the mapped data properties is found, 'and' matches when all of them are found and 'xor' matches when some but not all of them are found.
+ * @property {function} [filter] Filtering function. Called with each node of the component, only nodes for which the function returns true are affected by the style.
  * @property {object} [style] The style to apply to the shapes of the component
- * @property {object.<string, any>} [style.active] The style of active data points
- * @property {object.<string, any>} [style.inactive] The style of inactive data points
+ * @property {object.<string, any>} [style.active] The style of active data points. Each value can either be a static value or a function called with the node and the currently active nodes, which should return the value to apply.
+ * @property {object.<string, any>} [style.inactive] The style of inactive data points. Each value can either be a static value or a function called with the node and the currently active nodes, which should return the value to apply.
  * @example
  * {
  *    context: 'selection',
