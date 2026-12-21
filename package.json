@@ -54,7 +54,7 @@
     "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "rollup": "4.71.0",
-    "rollup-plugin-serve": "3.0.0",
+    "rollup-plugin-serve": "3.0.2",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
