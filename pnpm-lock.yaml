@@ -270,8 +270,8 @@ importers:
         specifier: 4.71.0
         version: 4.71.0
       rollup-plugin-serve:
-        specifier: 3.0.0
-        version: 3.0.0
+        specifier: 3.0.2
+        version: 3.0.2
       typescript:
         specifier: 7.0.2
         version: 7.0.2
@@ -4657,8 +4657,8 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
-  rollup-plugin-serve@3.0.0:
-    resolution: {integrity: sha512-DjVRhbwC0OgP1Q1sj8Lvx12ee60UTZM767kkjT61sYKHw/wLpANAw3VZN5ZMa5NlvO8bYpfTaqiUrW+icAjXFg==}
+  rollup-plugin-serve@3.0.2:
+    resolution: {integrity: sha512-QLaJ7zekfouHYukLtkDuQkA1w4Yy9FTHMbJEwF2bZk0UKbC03zgZ1KnwdW26IvvVx5cxkWJ0caXD7IJ9MuZkeg==}
 
   rollup@4.71.0:
     resolution: {integrity: sha512-cQt7DdTdN2RZQ7zaGNMh9mJDAo2pP4KoX+WCp7Ud9Cr2I95VQf/WRHBcykiSh2q4lRri8Botoc1hZ1o6hJ17nQ==}
@@ -9772,7 +9772,7 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.2.19
       '@rolldown/binding-win32-x64-msvc': 1.2.19
 
-  rollup-plugin-serve@3.0.0:
+  rollup-plugin-serve@3.0.2:
     dependencies:
       mime: 4.1.2
       opener: 1.5.2
