@@ -216,8 +216,8 @@ importers:
         specifier: 0.2.9
         version: 0.2.9(oxfmt@0.84.0)
       '@qlik/oxlint-config':
-        specifier: 0.8.10
-        version: 0.8.10(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))
+        specifier: 0.8.11
+        version: 0.8.11(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))
       '@rollup/plugin-babel':
         specifier: 7.2.1
         version: 7.2.1(@babel/core@8.1.9)(rollup@4.71.1)(supports-color@7.2.0)
@@ -1837,8 +1837,8 @@ packages:
     peerDependencies:
       oxfmt: '>=0.38.0'
 
-  '@qlik/oxlint-config@0.8.10':
-    resolution: {integrity: sha512-fpywm/7uYbi18hqErXtTNSmnz0JFKzbA5lt6qfNCEE1kiQRo5pdG9w3LyrdhT/QHynUpy2P+cmpyDR3bO4nKsw==}
+  '@qlik/oxlint-config@0.8.11':
+    resolution: {integrity: sha512-m2Wyxvwr3vdwDcWgSGhs8Cj86mNeJNNjxxoazhTYtpmB8HJ42MAmGbJ5lbQ3ouhko6C0MYPpINqEVyr25aaREg==}
     peerDependencies:
       oxlint: '>=1.61.0'
       oxlint-tsgolint: '>=0.18.0'
@@ -6934,7 +6934,7 @@ snapshots:
     dependencies:
       oxfmt: 0.84.0
 
-  '@qlik/oxlint-config@0.8.10(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))':
+  '@qlik/oxlint-config@0.8.11(oxlint-tsgolint@7.1.2000)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))':
     dependencies:
       oxlint: 1.99.0(oxlint-tsgolint@7.1.2000)
       oxlint-tsgolint: 7.1.2000
