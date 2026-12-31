@@ -857,7 +857,7 @@
           "type": "string"
         },
         "filter": {
-          "description": "Filtering function. Called with each node of the component, only nodes for which the function returns true are affected by the style.",
+          "description": "Filtering function. Called with each leaf node of the component, containers are left out as they cannot be styled. Only nodes for which the function returns true are affected by the style.",
           "optional": true,
           "type": "function"
         },
@@ -880,7 +880,7 @@
               ]
             },
             "inactive": {
-              "description": "The style of inactive data points. Each value can either be a static value or a function called with the node and the currently active nodes, which should return the value to apply.",
+              "description": "The style of inactive data points. Each value can either be a static value or a function which should return the value to apply. The function is called with the node, and on updates also with the currently active nodes as a second argument.",
               "optional": true,
               "type": "object",
               "generics": [
@@ -992,7 +992,7 @@
           }
         },
         "propagation": {
-          "description": "Control the event propagation when multiple shapes are tapped. Available option is 'stop', which prevents the trigger from propagating further than the first shape. Disabled by default",
+          "description": "Control the event propagation when multiple shapes match the trigger, whether it is a tap or the pointer moving over them. Available option is 'stop', which prevents the trigger from propagating further than the first shape. Disabled by default",
           "optional": true,
           "kind": "literal",
           "value": "'stop'"
