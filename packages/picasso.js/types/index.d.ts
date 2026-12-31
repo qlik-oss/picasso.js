@@ -320,7 +320,7 @@ declare namespace picassojs {
     type BrushConsumeSettings = {
         context?: string;
         data?: string[];
-        mode?: string;
+        mode?: "and" | "or" | "xor";
         filter?: ()=>void;
         style?: {
             active?: object;
@@ -336,12 +336,12 @@ declare namespace picassojs {
     };
 
     type BrushTriggerSettings = {
-        on?: string;
-        action?: string;
+        on?: "tap" | "over";
+        action?: "add" | "remove" | "set" | "toggle" | (()=>void);
         contexts?: string[];
         data?: string[];
-        propagation?: string;
-        globalPropagation?: string;
+        propagation?: "stop";
+        globalPropagation?: "stop";
         touchRadius?: number;
         mouseRadius?: number;
     };
